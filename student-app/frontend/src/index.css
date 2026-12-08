@@ -1,0 +1,22 @@
+body {
+  background-color: #f4f6f9;
+  font-family: Arial, sans-serif;
+}
+
+h2 {
+  color: #212529;
+  font-weight: 700;
+}
+
+.card {
+  border: none;
+  border-radius: 10px;
+}
+
+.table {
+  vertical-align: middle;
+}
+
+button {
+  cursor: pointer;
+}
